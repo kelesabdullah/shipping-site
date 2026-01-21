@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voyager Chartering | M/V ISARTAL</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&family=Roboto:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .ship-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .ship-gallery img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 4px;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+
+        .ship-gallery img:hover {
+            transform: scale(1.02);
+            box-shadow: var(--shadow-md);
+        }
+
+        .specs-table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .specs-table th,
+        .specs-table td {
+            padding: 1.2rem;
+            border-bottom: 1px solid #eee;
+            text-align: left;
+        }
+
+        .specs-table th {
+            background-color: var(--primary-color);
+            color: white;
+            width: 35%;
+            font-weight: 500;
+        }
+
+        .specs-table tr:last-child td {
+            border-bottom: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Page Loader -->
+    <div class="loader-wrapper">
+        <div class="loader"></div>
+    </div>
+
+    <div class="top-bar">
+        <span><i class="fas fa-phone-alt"></i> +90 216 567 96 96</span>
+        <span><i class="fas fa-envelope"></i> office@voyagerchartering.com</span>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo"><i class="fas fa-anchor"></i> VOYAGER</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="company.html">Company</a></li>
+            <li><a href="activities.html">Activities</a></li>
+            <li><a href="fleet.html" class="active">Fleet</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <header class="hero" style="min-height: 40vh; background-image: url('assets/images/hero-bg-2.jpg');">
+        <div class="hero-content fade-in-up">
+            <h1>M/V ISARTAL</h1>
+            <p>General Cargo Ship</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="section-title fade-in-up">
+            <h2>Gallery</h2>
+        </div>
+        <div class="ship-gallery fade-in-up">
+            <img src="assets/images/isartal/WhatsApp Image 2026-01-19 at 15.09.06.jpeg" alt="Isartal 1">
+            <img src="assets/images/isartal/WhatsApp Image 2026-01-19 at 15.09.06 (1).jpeg" alt="Isartal 2">
+            <img src="assets/images/isartal/WhatsApp Image 2026-01-19 at 15.09.06 (2).jpeg" alt="Isartal 3">
+            <img src="assets/images/isartal/WhatsApp Image 2026-01-19 at 15.09.06 (3).jpeg" alt="Isartal 4">
+            <img src="assets/images/isartal/WhatsApp Image 2026-01-19 at 15.09.07.jpeg" alt="Isartal 5">
+        </div>
+    </section>
+
+    <section class="section" style="background-color: #f8f9fa;">
+        <div class="section-title">
+            <h2>Technical Specifications</h2>
+        </div>
+        <div style="max-width: 800px; margin: 0 auto;">
+            <table class="specs-table">
+                <tr>
+                    <th>Vessel Name</th>
+                    <td>M/V ISARTAL</td>
+                </tr>
+                <tr>
+                    <th>Type</th>
+                    <td>General Cargo</td>
+                </tr>
+                <tr>
+                    <th>Built</th>
+                    <td>Pending Info</td>
+                </tr>
+                <tr>
+                    <th>Flag</th>
+                    <td>Pending Info</td>
+                </tr>
+                <tr>
+                    <th>Summer DWT</th>
+                    <td>Pending Info</td>
+                </tr>
+                <tr>
+                    <th>Length Overall (LOA)</th>
+                    <td>Pending Info</td>
+                </tr>
+                <tr>
+                    <th>Beam</th>
+                    <td>Pending Info</td>
+                </tr>
+                <tr>
+                    <th>Draft</th>
+                    <td>Pending Info</td>
+                </tr>
+            </table>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="assets/images/isartal/ship partıcular.pdf" class="btn" download><i class="fas fa-file-pdf"></i>
+                    Download Ship Particulars</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Voyager Chartering</h4>
+                <p>Your trusted partner in maritime transportation.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="company.html">Company</a></li>
+                    <li><a href="activities.html">Activities</a></li>
+                    <li><a href="fleet.html">Fleet</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Istanbul, Turkey</p>
+                <p>info@voyagerchartering.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Voyager Chartering. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

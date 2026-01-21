@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voyager Chartering | Fleet</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&family=Roboto:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Non-blocking FontAwesome or moved to footer recommended if offline -->
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        media="print" onload="this.media='all'">
+</head>
+
+<body>
+
+    <!-- Page Loader -->
+    <div class="loader-wrapper">
+        <div class="loader"></div>
+    </div>
+    <script>
+        // Inline Failsafe: Force remove loader after 2.5s even if external resources hang
+        setTimeout(function () {
+            var loader = document.querySelector('.loader-wrapper');
+            if (loader) {
+                loader.classList.add('hidden');
+                loader.style.pointerEvents = 'none'; // Double safety
+            }
+        }, 2500);
+    </script>
+
+    <div class="top-bar">
+        <span><i class="fas fa-phone-alt"></i> +90 216 567 96 96</span>
+        <span><i class="fas fa-envelope"></i> office@voyagerchartering.com</span>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo"><i class="fas fa-anchor"></i> VOYAGER</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="company.html">Company</a></li>
+            <li><a href="activities.html">Activities</a></li>
+            <li><a href="fleet.html" class="active">Fleet</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <header class="hero" style="min-height: 50vh; background-image: url('assets/images/hero-bg-2.jpg');">
+        <div class="hero-content fade-in-up">
+            <h1>Our Fleet</h1>
+            <p>Modern Vessels, Proven Performance.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="fleet-list fade-in-up">
+
+            <!-- Ship 1: DREAMS -->
+            <div class="ship-list-item">
+                <div class="ship-list-img">
+                    <img src="assets/images/dreams/WhatsApp%20Image%202026-01-19%20at%2015.08.43.jpeg" alt="M/V DREAMS">
+                </div>
+                <div class="ship-list-info">
+                    <h3>M/V DREAMS</h3>
+                    <p style="color: var(--accent-color); font-weight: 500;">General Cargo Ship</p>
+
+                    <div class="ship-specs-mini">
+                        <div>
+                            <strong>DWT</strong>
+                            <span>Pending</span>
+                        </div>
+                        <div>
+                            <strong>Draft</strong>
+                            <span>Pending</span>
+                        </div>
+                        <div>
+                            <strong>Flag</strong>
+                            <span>Pending</span>
+                        </div>
+                        <div>
+                            <strong>Built</strong>
+                            <span>Pending</span>
+                        </div>
+                    </div>
+
+                    <p style="margin-bottom: 1.5rem;">Singledecker, Steelfloored, Gearless. Strengthened for heavy
+                        cargoes.</p>
+
+                    <a href="dreams.html" class="btn" style="align-self: flex-start; padding: 0.7rem 2rem;">Full
+                        Details</a>
+                </div>
+            </div>
+
+            <!-- Ship 2: ISARTAL -->
+            <div class="ship-list-item">
+                <div class="ship-list-img">
+                    <img src="assets/images/isartal/WhatsApp%20Image%202026-01-19%20at%2015.09.06.jpeg"
+                        alt="M/V ISARTAL">
+                </div>
+                <div class="ship-list-info">
+                    <h3>M/V ISARTAL</h3>
+                    <p style="color: var(--accent-color); font-weight: 500;">General Cargo Ship</p>
+
+                    <div class="ship-specs-mini">
+                        <div>
+                            <strong>DWT</strong>
+                            <span>Pending</span>
+                        </div>
+                        <div>
+                            <strong>Draft</strong>
+                            <span>Pending</span>
+                        </div>
+                        <div>
+                            <strong>Flag</strong>
+                            <span>Pending</span>
+                        </div>
+                        <div>
+                            <strong>Built</strong>
+                            <span>Pending</span>
+                        </div>
+                    </div>
+
+                    <p style="margin-bottom: 1.5rem;">Singledecker, Doubleskinned, Boxlike. Suitable for grain and bulk
+                        cargoes.</p>
+
+                    <a href="isartal.html" class="btn" style="align-self: flex-start; padding: 0.7rem 2rem;">Full
+                        Details</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Voyager Chartering</h4>
+                <p>Your trusted partner in maritime transportation.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="company.html">Company</a></li>
+                    <li><a href="activities.html">Activities</a></li>
+                    <li><a href="fleet.html">Fleet</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Istanbul, Turkey</p>
+                <p>info@voyagerchartering.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Voyager Chartering. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
